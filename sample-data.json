@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "lastUpdated": "2025-01-15T10:00:00.000Z",
+  "team": "Team Demo",
+  "samples": {
+    "Control": {
+      "initial_length_cm": 5.0,
+      "area_mm2": 100,
+      "measurements": [
+        { "load_g": 1200, "deformation_cm": 0.15, "obs": "" },
+        { "load_g": 1350, "deformation_cm": 0.18, "obs": "" },
+        { "load_g": 1280, "deformation_cm": 0.16, "obs": "slight crack" }
+      ]
+    },
+    "Coconut": {
+      "initial_length_cm": 5.0,
+      "area_mm2": 100,
+      "measurements": [
+        { "load_g": 900, "deformation_cm": 0.22, "obs": "" },
+        { "load_g": 950, "deformation_cm": 0.24, "obs": "" },
+        { "load_g": 880, "deformation_cm": 0.20, "obs": "" }
+      ]
+    }
+  }
+}
