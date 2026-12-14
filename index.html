@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaylord Fucker — Sound & Audiovisual Production</title>
+  <meta name="description" content="Maestro en Música con énfasis en Ingeniería de Sonido y Composición. Producción de sonido para cine y música.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- ================= NAV ================= -->
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="index.html" class="nav__brand">GAYLORD<span>FUCKER</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Menu">☰</button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html" data-i18n="nav_home">Inicio</a></li>
+        <li><a href="about.html" data-i18n="nav_about">Sobre mí</a></li>
+        <li><a href="services.html" data-i18n="nav_services">Servicios</a></li>
+        <li><a href="portfolio.html" data-i18n="nav_portfolio">Portafolio</a></li>
+        <li><a href="contact.html" data-i18n="nav_contact">Contacto</a></li>
+        <li>
+          <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+            <span class="lang-active">ES</span><span class="lang-sep">/</span><span>EN</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <header class="hero" id="hero">
+    <div class="hero__grain"></div>
+    <div class="hero__vignette"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow" data-i18n="hero_eyebrow">Ingeniería de sonido · Producción audiovisual</p>
+      <h1 class="hero__title">Gaylord<br><em>Fucker</em></h1>
+      <p class="hero__subtitle" data-i18n="hero_subtitle">
+        Maestro en Música & MSc en Creación Audiovisual. Producción de sonido para cine y música.
+      </p>
+      <div class="hero__cta">
+        <a href="portfolio.html" class="btn btn--primary" data-i18n="hero_cta1">Ver portafolio</a>
+        <a href="contact.html" class="btn btn--ghost" data-i18n="hero_cta2">Contactar</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span data-i18n="hero_scroll">Desliza</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- ================= SHOWREEL ================= -->
+  <section class="section showreel">
+    <div class="container">
+      <span class="section__label" data-i18n="showreel_label">Showreel</span>
+      <h2 class="section__title" data-i18n="showreel_title">Trabajo en movimiento</h2>
+      <div class="showreel__frame">
+        <video controls poster="assets/images/project-01.jpg">
+          <source src="assets/video/showreel.mp4" type="video/mp4">
+          <span data-i18n="showreel_no_video">Tu navegador no soporta video HTML5.</span>
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FEATURED ================= -->
+  <section class="section section--dark">
+    <div class="container">
+      <span class="section__label" data-i18n="featured_label">Selección</span>
+      <h2 class="section__title" data-i18n="featured_title">Proyectos destacados</h2>
+      <div class="featured-grid" id="featuredGrid"></div>
+      <div class="section__footer-cta">
+        <a href="portfolio.html" class="btn btn--outline" data-i18n="featured_cta">Ver todos los proyectos →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= COLLABORATORS ================= -->
+  <section class="section section--collab">
+    <div class="container">
+      <p class="collab__label" data-i18n="collab_label">He colaborado con</p>
+      <div class="collab__logos">
+        <img src="assets/images/logo-atico.png" alt="Centro Ático">
+        <img src="assets/images/logo-cap.png" alt="CAP">
+        <img src="assets/images/logo-visualzz.png" alt="Visualzz Photo">
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA FINAL ================= -->
+  <section class="section section--cta">
+    <div class="container container--narrow">
+      <h2 class="cta__title" data-i18n="cta_title">¿Tienes un proyecto en mente?</h2>
+      <p class="cta__text" data-i18n="cta_text">Hablemos de sonido, imagen y lo que puedas imaginar.</p>
+      <a href="contact.html" class="btn btn--primary" data-i18n="cta_button">Escríbeme</a>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Gaylord Fucker. <span data-i18n="footer_rights">Todos los derechos reservados.</span></p>
+      <div class="footer__social">
+        <a href="https://www.instagram.com/kika_prodofficial" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:kikasoundav@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/portfolio.js"></script>
+</body>
+</html>
